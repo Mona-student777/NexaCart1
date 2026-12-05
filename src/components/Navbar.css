@@ -1,0 +1,11 @@
+.nav-link {
+     display : flex;
+     align-items:center;
+     gap:0.5rem;
+
+}
+.nav-link:hover{
+     color:rgba(7, 106, 177, 0.78);
+     transform:scale(1);
+
+}
