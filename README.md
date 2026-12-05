@@ -14,3 +14,44 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+# NexaCart — Modern E-Commerce Website
+
+NexaCart is a modern, responsive e-commerce frontend built with React, Tailwind CSS, and Vite. The project currently focuses on creating a polished landing experience, including a promotional banner, responsive navigation, and an engaging hero section.
+
+![Project Status](https://img.shields.io/badge/status-in%20development-orange)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+
+## Features
+
+- Promotional offer banner
+- Responsive and accessible navigation
+- Modern hero section
+- Mobile-first responsive design
+- Clean and reusable component structure
+- Styling powered by Tailwind CSS
+
+## Tech Stack
+
+- **Frontend:** React
+- **Styling:** Tailwind CSS
+- **Language:** JavaScript
+- **Build Tool:** Vite
+- **Package Manager:** npm
+
+## Getting Started
+
+### Prerequisites
+
+installed:
+
+- Node.js 18 or later
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+```bash
