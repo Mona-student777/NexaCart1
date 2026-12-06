@@ -8,7 +8,7 @@ const Productscategory = () => {
   const {category} =useParams();
   return (
   <>
-     {/* <div className="  grid grid-cols-2  mt-10 gap-5 justify-start max-w-7xl px-5 py-6  products-category">
+     <div className="  grid grid-cols-2  mt-10 gap-5 justify-start max-w-7xl px-5 py-6  products-category">
        <aside className=" max-w-5xl gap-4 mx-auto  border px-10 py-8 border-gray-300  filter ">
            <div className=" flex flex-col justify-center items-start gap-5 ">
          <h2 className="font-mono capitalize text-2xl  ">Filter</h2>
@@ -124,12 +124,12 @@ const Productscategory = () => {
             </div>
            </div>
        </section>
-     </div> */}
+     </div>
 
 
 
 
-
+{/* 
 
 <div className="mx-auto mt-8 grid w-full max-w-7xl grid-cols-1 gap-8 px-4 py-6 sm:px-6 lg:grid-cols-[260px_minmax(0,1fr)]">
   <aside className="h-fit rounded-xl border border-gray-200 bg-white p-5 sm:p-6">
@@ -248,7 +248,7 @@ const Productscategory = () => {
       ))}
     </div>
   </section>
-</div>
+</div> */}
 
   </>
   )
