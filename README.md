@@ -35,7 +35,7 @@ NexaCart is a modern, responsive e-commerce frontend built with React, Tailwind 
 
 ## Tech Stack
 
-- **Frontend:** React
+- **Frontend:** Reactgit status
 - **Styling:** Tailwind CSS
 - **Language:** JavaScript
 - **Build Tool:** Vite
