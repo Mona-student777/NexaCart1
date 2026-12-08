@@ -63,7 +63,7 @@ const Productscollection = () => {
         <div className=" max-w-7xl max-auto  flex flex-nowrap gap-4 snap-x scroll-smooth  snap-mandatory scrollbar-hide toch-pan-x overflow-x-auto lg:overflow-x-hidden">
           {productsitems.map((items)=>{
                return <div key={items.id} className=" flex flex-col items-center shrink-0 snap-start  basis-[calc((100%-0.75rem)/3)]   md:basis-[calc((100%-2.25rem)/4)] lg:basis-[calc((100%-4.5rem)/7)] gap-2  ">
-                    <Link to={`/category/${items.category}`}>
+                    <Link to={`/products/${items.category}`}>
                     <img src={items.img} alt={items.name} className="h-40 w-40 cursor-pointer max-w-40 hover:scale-105  duration-300  object-fill rounded-4xl" />
                     <span className="text-orange-950 text-1xl font-sans"> {items.name}</span> 
                      </Link>

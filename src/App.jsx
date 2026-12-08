@@ -7,13 +7,13 @@ import Cart from "./navpages/Cart"
 import Wishlist from "./navpages/Wishlist"
 import Giftcard from "./navpages/Giftcard"
 import Home from "./navpages/Home" ;
-
+import Productscategory from "./navpages/Productscategory";
 const App = () => {
   return (
     <>         
        <Routes> 
        <Route path="/" element={<Layout />}>
-
+        <Route path="/products/:category" element={<Productscategory />}/>
         <Route index element={<Home />} />
         <Route path="/logo" element={<Logo />} />
         <Route path="/login" element={<Login />} />
